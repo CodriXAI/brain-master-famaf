@@ -52,7 +52,6 @@ Todos los miembros revisor del equipo revisan individualmente el producto de tra
 * Se entrega el producto de trabajo del autor junto con la lista de defectos /observaciones con el fin de que se hagan las correcciones necesarias
 * Una vez corregido, si el moderador aprueba, finaliza el proceso, caso contrario se someterá a otra revisión. 
 
-## 
 ## Explicar el proceso de administración del proyecto
 Aquel que se encarga de asegurar la ejecución eficiente de las fases del proceso de desarrollo, se divide en 3 partes.
 ### Planeamiento

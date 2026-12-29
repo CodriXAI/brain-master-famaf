@@ -12,4 +12,4 @@ Temario dividido por capitulos para poder entender las secciones y poder facilit
 
 ## Prácticas:
 * 11 de Septiembre:
-	* [[CASOS DE USO]]
+	* [[IS_TP/PARCIAL 1/PRACTICAS_PARCIAL/CASOS DE USO]]
