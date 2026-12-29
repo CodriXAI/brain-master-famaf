@@ -5,3 +5,4 @@ Ejercicios sobre modelado de entidad relación.
 * [[Ejercicio 3]]
 * [[Ejercicio 4]]
 * [[Ejercicio 5]]
+* [[Ejercicio A]]

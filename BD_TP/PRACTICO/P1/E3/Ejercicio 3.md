@@ -37,5 +37,4 @@ Es relación 1 <-> N
 
 ## Diagrama de E-R
 
-
-![[p1_e3.png]]
+![ejercicio_3](ejercicio_3.png)
