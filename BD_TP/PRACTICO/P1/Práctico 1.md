@@ -1,7 +1,7 @@
 Ejercicios sobre modelado de entidad relación.
 # INDEX
-* [[Ejercicio 1]]
-* [[Ejercicio 2]]
+* [[BD_TP/PRACTICO/P1/E1/Ejercicio 1]]
+* [[BD_TP/PRACTICO/P1/E2/Ejercicio 2]]
 * [[Ejercicio 3]]
 * [[Ejercicio 4]]
 * [[Ejercicio 5]]
