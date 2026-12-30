@@ -1,6 +1,6 @@
 ![ejercicio_filminas_1](ejercicio_filmina_1.png)
 
-
+Aclaración: Es el ejercicio 4 del practico 2. Asi que ya está hecho.
 ## Lo que ya esta hecho
 
 **Generalización Disjunta y Parcial:**
